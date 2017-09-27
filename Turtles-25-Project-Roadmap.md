@@ -10,4 +10,10 @@
 ### ACT 2: Coding sprint 
 TBD
 
+## Project chosen 
+Zentab chrome extension
+
+## Tech Stack
+- React (create-react-app boilerplate)
+- Styleguide (TBD)
 
