@@ -17,3 +17,7 @@ Zentab chrome extension
 - React (create-react-app boilerplate)
 - Styleguide (TBD)
 
+## Git workflow
+- Don't push to master branch directly, make pull requests to development branch while in development.
+- Developer's feature branch --> development branch (Review & approve by another person) --> master branch
+
